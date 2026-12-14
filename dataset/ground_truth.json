@@ -1,0 +1,25 @@
+
+[
+  {
+    "document_id": "PO-TEST-001",
+    "expected_status": "valid",
+    "expected_values": {
+      "purchase_order_number": "PO-1001",
+      "buyer": "ABC Healthcare",
+      "quantity": 500,
+      "unit_price": 12.50
+    },
+    "expected_issues": []
+  },
+  {
+    "document_id": "PO-TEST-002",
+    "expected_status": "valid",
+    "expected_values": {
+      "purchase_order_number": "PO-1002",
+      "buyer": "City Medical Centre",
+      "quantity": 1000,
+      "unit_price": 5.00
+    },
+    "expected_issues": []
+  }
+]
